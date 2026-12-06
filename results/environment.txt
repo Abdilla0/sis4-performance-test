@@ -1,0 +1,12 @@
+date: 2026-12-06T12:29:36
+os: Windows-11-10.0.26300-SP0
+processor: AMD64 Family 23 Model 104 Stepping 1, AuthenticAMD
+logical CPUs: 12
+python: 3.13.3
+locust: 2.48.0
+target: http://127.0.0.1:8000 (same machine as the load generator)
+levels (users): [40, 80, 120, 160, 200]
+measured duration per level: 60s (stats reset after ramp-up)
+think time: 0.5-1.5 s uniform; mix list:detail:search = 6:3:1
+data volume: none (no database; responses are ~60-byte JSON)
+RAM: fill in by hand in the README
